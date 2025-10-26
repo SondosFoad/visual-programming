@@ -1,0 +1,9 @@
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\bin\Debug\Registration.exe.config
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\bin\Debug\Registration.exe
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\bin\Debug\Registration.pdb
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\obj\Debug\Registration.csprojResolveAssemblyReference.cache
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\obj\Debug\Registration.Form1.resources
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\obj\Debug\Registration.Properties.Resources.resources
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\obj\Debug\Registration.csproj.GenerateResource.Cache
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\obj\Debug\Registration.exe
+c:\users\almagid\documents\visual studio 2015\Projects\Registration\Registration\obj\Debug\Registration.pdb
